@@ -1,0 +1,6 @@
+{
+  "name": "JDCHISCO Auto Workshop",
+  "description": "Professional car repairs, diagnostics, and vehicle maintenance in Kubwa, Abuja. Call 08065630788 or chat on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
