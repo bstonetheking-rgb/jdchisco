@@ -9,7 +9,7 @@ export function AboutSection() {
   return (
     <section
       id="about"
-      className="bg-[#F7F7F3] border-y border-black/10 py-20 sm:py-24"
+      className="bg-white border-t border-black/10 py-20 sm:py-24"
     >
       <div className="max-w-[1320px] mx-auto px-5 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">

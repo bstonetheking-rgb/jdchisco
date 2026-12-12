@@ -18,8 +18,8 @@ export function Footer({ onSelectService }) {
           <div className="lg:col-span-4 space-y-4">
             <BrandLogo theme="dark" />
             <p className="text-sm text-neutral-400 leading-relaxed max-w-sm">
-              Professional automobile repairs, engine diagnostics, and routine vehicle
-              maintenance in Kubwa, Abuja.
+              Car repairs, diagnostics, painting &amp; panel beating, engine oil, brake pads, car
+              parts, and accessories in Kubwa, Abuja.
             </p>
             <div className="pt-2 flex items-center gap-3">
               <a
@@ -64,9 +64,9 @@ export function Footer({ onSelectService }) {
           {/* Services Links */}
           <div className="lg:col-span-3">
             <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-[#3B82F6]">
-              Services
+              Services &amp; Sales
             </h3>
-            <ul className="mt-4 space-y-2.5">
+            <ul className="mt-4 grid grid-cols-1 gap-2">
               {SERVICES.map((service) => (
                 <li key={service.title}>
                   <a

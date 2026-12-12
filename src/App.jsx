@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { AboutSection } from './components/AboutSection';
 import { AdvantageStrip } from './components/AdvantageStrip';
+import { BodyworkAndPartsSection } from './components/BodyworkAndPartsSection';
 import { ContactSection } from './components/ContactSection';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 import { Footer } from './components/Footer';
@@ -20,6 +21,7 @@ export default function App() {
         <HeroSection />
         <AdvantageStrip />
         <ServicesSection onSelectService={setSelectedService} />
+        <BodyworkAndPartsSection onSelectService={setSelectedService} />
         <AboutSection />
         <WhyChooseSection />
         <GallerySection />

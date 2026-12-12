@@ -3,7 +3,10 @@ import {
   ClipboardCheck,
   Cpu,
   Disc,
+  Droplets,
   Gauge,
+  Package,
+  Paintbrush,
   Settings,
   Wrench,
 } from 'lucide-react';
@@ -17,6 +20,9 @@ const SERVICE_ICONS = {
   Disc,
   Settings,
   ClipboardCheck,
+  Paintbrush,
+  Package,
+  Droplets,
 };
 
 export function ServicesSection({ onSelectService }) {

@@ -91,6 +91,63 @@ export const SERVICES = [
       'Routine multi-point servicing tailored to your vehicle mileage and driving conditions in Kubwa and across Abuja.',
     icon: 'ClipboardCheck',
   },
+  {
+    number: '07',
+    title: 'Car Painting & Panel Beating',
+    description:
+      'Structural panel beating, dent straightening, bodywork preparation, and automotive spray painting for a clean factory-style finish.',
+    icon: 'Paintbrush',
+  },
+  {
+    number: '08',
+    title: 'Car Parts & Accessories',
+    description:
+      'Supply and fitting of dependable replacement car parts and practical automotive accessories for sedans, crossovers, and SUVs.',
+    icon: 'Package',
+  },
+  {
+    number: '09',
+    title: 'Engine Oil & Brake Pads Sales',
+    description:
+      'Quality motor oils including 20W-50 lubricants and reliable brake pads available for direct purchase or workshop installation.',
+    icon: 'Droplets',
+  },
+];
+
+export const SPECIALTY_OFFERINGS = [
+  {
+    id: 'car-painting',
+    title: 'Car Painting & Spray Booth Finishing',
+    category: 'Car Painting',
+    serviceKey: 'Car Painting & Panel Beating',
+    description:
+      'Careful surface preparation and automotive spray painting inside a controlled booth for smooth colour matching and clean gloss.',
+    image: '/assets/aistudio/images__12__1e001c62.jpeg',
+    alt: 'Automotive painter wearing respirator applying spray paint to a car hood at JDCHISCO Auto Workshop',
+    isProductPhoto: false,
+  },
+  {
+    id: 'panel-beating',
+    title: 'Panel Beating & Body Restoration',
+    category: 'Panel Beating',
+    serviceKey: 'Car Painting & Panel Beating',
+    description:
+      'Hands-on frame alignment, panel restoration, and bodywork repair to bring damaged vehicle bodies back into proper shape.',
+    image: '/assets/aistudio/images__14__3114ea58.jpeg',
+    alt: 'Technician performing panel beating and structural vehicle body repair at the workshop',
+    isProductPhoto: false,
+  },
+  {
+    id: 'oil-brake-parts',
+    title: 'Engine Oil, Brake Pads & Car Parts',
+    category: 'Parts, Oil & Accessories',
+    serviceKey: 'Engine Oil & Brake Pads Sales',
+    description:
+      'Direct sales of 20W-50 engine oil (such as Total Quartz 5000 5L), brake pads, replacement car parts, and everyday car accessories.',
+    image: '/assets/aistudio/1_9be4cb66.jpg',
+    alt: 'Total Quartz 5000 20W-50 5L engine oil bottle sold at JDCHISCO Auto Workshop',
+    isProductPhoto: true,
+  },
 ];
 
 export const WHY_CHOOSE_ITEMS = [
